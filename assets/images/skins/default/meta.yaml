@@ -1,0 +1,9 @@
+# meta.yaml
+scale: 0.7
+antialiasing: true
+
+holdNotePath: "NOTE_hold_assets"
+noteSheet: "notes"
+strumlineSheet: "noteStrumline"
+noteSplashSheet: "noteSplashes"
+fps: 24
